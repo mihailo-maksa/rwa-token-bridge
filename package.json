@@ -29,6 +29,7 @@
     "prettier": "^3.1.0",
     "prettier-plugin-solidity": "^1.2.0",
     "solidity-coverage": "^0.8.5",
-    "typescript": "^5.3.2"
+    "typescript": "^5.3.2",
+    "blockintel-gate-sdk": "^0.3.6"
   }
 }
